@@ -1,0 +1,1 @@
+#!/bin/bashecho "Starting Simple Student Management System..."java StudentManagementSystem

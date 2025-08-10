@@ -1,0 +1,4 @@
+STU001,Gowtham,gowtham09@gmail.com,Computer Science,3.75
+STU002,Jeevan,jeevan27@gmail.com,Mathematics,3.92
+STU003,Harshith,harshi23@gmail.com,Physics,3.45
+STU004,Gopal,gopal20@gmail.com,Chemistry,3.68
